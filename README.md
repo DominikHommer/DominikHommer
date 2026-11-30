@@ -31,7 +31,6 @@ I recently completed my **B.Sc. in Artificial Intelligence and Data Science** at
 My research focuses on **deep learning, computer vision, and Vision Transformers** — particularly for document understanding and structured data extraction. I'm also the founder of **[Casdo Labs](https://github.com/DominikHommer)**, where I'm building **Patronus**, an AI security platform for LLM monitoring, red-teaming, and safety guardrails.
 
 - 🎓 **B.Sc. AI & Data Science** — OTH Regensburg *(Completed March 2026)*
-- 🎓 **M.Sc. Data Science** (ML & Statistics) — Uppsala University *(Starting Sept 2026)*
 - ✈️ **Mitacs Globalink Research Intern** — University of Alberta, Canada *(May–July 2026, DAAD Scholarship)*
 - 🔬 **Research:** Table structure recognition, document digitalization, multimodal AI
 - 🏗️ **Founder:** Casdo Labs — building Patronus (AI security for LLMs)
