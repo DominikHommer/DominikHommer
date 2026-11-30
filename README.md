@@ -26,7 +26,7 @@
 
 ## 🧠 About Me
 
-I recently completed my **B.Sc. in Artificial Intelligence and Data Science** at [OTH Regensburg](https://informatik-mathematik.oth-regensburg.de) (March 2026) and will be starting my **M.Sc. in Data Science** *(Machine Learning and Statistics track)* at **Uppsala University, Sweden** in September 2026.
+I recently completed my **B.Sc. in Artificial Intelligence and Data Science** at [OTH Regensburg](https://informatik-mathematik.oth-regensburg.de) (March 2026).
 
 My research focuses on **deep learning, computer vision, and Vision Transformers** — particularly for document understanding and structured data extraction. I'm also the founder of **[Casdo Labs](https://github.com/DominikHommer)**, where I'm building **Patronus**, an AI security platform for LLM monitoring, red-teaming, and safety guardrails.
 
